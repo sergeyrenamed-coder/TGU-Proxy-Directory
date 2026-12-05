@@ -2,18 +2,26 @@
   "schema_version": 1,
   "service": "TGU RU Checker",
   "checker": "yandex_cloud_ru",
-  "generated_at": "2026-12-05T05:48:56Z",
+  "generated_at": "2026-12-05T15:07:34Z",
   "status": "active",
-  "cursor": 1182,
+  "cursor": 1210,
   "ttl_hours": 24,
   "totals": {
-    "catalog": 992,
-    "checked": 86,
+    "catalog": 1035,
+    "checked": 91,
     "working": 5,
-    "failed": 81,
-    "coverage_percent": 8.7
+    "failed": 86,
+    "coverage_percent": 8.8
   },
   "checks": [
+    {
+      "proxy_id": "03f406b37ae70f2f96bb",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:23Z"
+    },
     {
       "proxy_id": "0437b81187c910d1227d",
       "type": "MTProto",
@@ -29,14 +37,6 @@
       "latency_ms": null,
       "failure_code": "timeout",
       "checked_at": "2026-12-05T05:48:17Z"
-    },
-    {
-      "proxy_id": "073f4128b626978f4ec1",
-      "type": "MTProto",
-      "status": "failed",
-      "latency_ms": null,
-      "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:15:56Z"
     },
     {
       "proxy_id": "07486be1a2bae7b6b428",
@@ -71,22 +71,6 @@
       "checked_at": "2026-12-04T17:05:10Z"
     },
     {
-      "proxy_id": "142b99ae6ed6afb8104a",
-      "type": "MTProto",
-      "status": "failed",
-      "latency_ms": null,
-      "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:16:10Z"
-    },
-    {
-      "proxy_id": "156d4128295e9e86cec7",
-      "type": "MTProto",
-      "status": "failed",
-      "latency_ms": null,
-      "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:16:00Z"
-    },
-    {
       "proxy_id": "160096bffb1054e893b3",
       "type": "MTProto",
       "status": "failed",
@@ -103,12 +87,12 @@
       "checked_at": "2026-12-04T17:05:06Z"
     },
     {
-      "proxy_id": "273c2bf7ff969972179f",
+      "proxy_id": "2769ce8e704c36fdf196",
       "type": "MTProto",
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:16:00Z"
+      "checked_at": "2026-12-05T15:07:27Z"
     },
     {
       "proxy_id": "283419b9ca065b463ea6",
@@ -143,12 +127,12 @@
       "checked_at": "2026-12-05T05:48:10Z"
     },
     {
-      "proxy_id": "310337512812a441dcd2",
+      "proxy_id": "2d434be968af4ede2116",
       "type": "MTProto",
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:15:53Z"
+      "checked_at": "2026-12-05T15:07:30Z"
     },
     {
       "proxy_id": "36e1ba729067965fe5ff",
@@ -178,9 +162,9 @@
       "proxy_id": "428b6c2030a7e7cfa451",
       "type": "MTProto",
       "status": "working",
-      "latency_ms": 132,
+      "latency_ms": 104,
       "failure_code": "none",
-      "checked_at": "2026-12-05T05:48:03Z"
+      "checked_at": "2026-12-05T15:07:20Z"
     },
     {
       "proxy_id": "42e18cd7a84165852872",
@@ -189,6 +173,14 @@
       "latency_ms": null,
       "failure_code": "timeout",
       "checked_at": "2026-12-04T23:56:28Z"
+    },
+    {
+      "proxy_id": "45039d0fe788b0572dea",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:23Z"
     },
     {
       "proxy_id": "462e4d234dc3127ba9d8",
@@ -207,12 +199,28 @@
       "checked_at": "2026-12-05T05:48:56Z"
     },
     {
+      "proxy_id": "4c3a04e5c04bcb46f52d",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:34Z"
+    },
+    {
       "proxy_id": "4c47201feab4b78a6313",
       "type": "MTProto",
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
       "checked_at": "2026-12-05T05:48:07Z"
+    },
+    {
+      "proxy_id": "4cbccedd1b93ad63c7e5",
+      "type": "MTProto",
+      "status": "working",
+      "latency_ms": 115,
+      "failure_code": "none",
+      "checked_at": "2026-12-05T15:07:30Z"
     },
     {
       "proxy_id": "4cf8fe9bf5c659886609",
@@ -263,6 +271,14 @@
       "checked_at": "2026-12-04T23:56:28Z"
     },
     {
+      "proxy_id": "59cb19e4b94ddbeb6d3d",
+      "type": "MTProto",
+      "status": "working",
+      "latency_ms": 104,
+      "failure_code": "none",
+      "checked_at": "2026-12-05T15:07:20Z"
+    },
+    {
       "proxy_id": "5b71f7bd5c910c85221e",
       "type": "MTProto",
       "status": "failed",
@@ -279,28 +295,20 @@
       "checked_at": "2026-12-04T17:05:13Z"
     },
     {
-      "proxy_id": "60ca0609c706f1697f47",
-      "type": "MTProto",
-      "status": "failed",
-      "latency_ms": null,
-      "failure_code": "timeout",
-      "checked_at": "2026-12-05T05:48:07Z"
-    },
-    {
       "proxy_id": "6234964ff8fc8db13749",
       "type": "MTProto",
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
-      "checked_at": "2026-12-04T17:05:13Z"
+      "checked_at": "2026-12-05T15:07:27Z"
     },
     {
       "proxy_id": "64154f9cdc02eb68d52f",
       "type": "MTProto",
-      "status": "working",
-      "latency_ms": 87,
-      "failure_code": "none",
-      "checked_at": "2026-12-05T05:48:03Z"
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:23Z"
     },
     {
       "proxy_id": "64e307accaaa7e79bf72",
@@ -319,14 +327,6 @@
       "checked_at": "2026-12-05T05:48:14Z"
     },
     {
-      "proxy_id": "6c9f0b516b492e2720f8",
-      "type": "MTProto",
-      "status": "failed",
-      "latency_ms": null,
-      "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:16:21Z"
-    },
-    {
       "proxy_id": "6f09f535c714a31846c7",
       "type": "MTProto",
       "status": "failed",
@@ -341,14 +341,6 @@
       "latency_ms": null,
       "failure_code": "timeout",
       "checked_at": "2026-12-05T05:48:10Z"
-    },
-    {
-      "proxy_id": "7396b0bcf8141781984a",
-      "type": "MTProto",
-      "status": "failed",
-      "latency_ms": null,
-      "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:16:03Z"
     },
     {
       "proxy_id": "78c31da1f05efa55644c",
@@ -372,7 +364,7 @@
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:16:00Z"
+      "checked_at": "2026-12-05T15:07:30Z"
     },
     {
       "proxy_id": "7ddab6e944fe97381702",
@@ -380,7 +372,15 @@
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
-      "checked_at": "2026-12-05T05:48:10Z"
+      "checked_at": "2026-12-05T15:07:30Z"
+    },
+    {
+      "proxy_id": "802ed23a6c57fd7b2ff1",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:23Z"
     },
     {
       "proxy_id": "84dff2578ee8685d2bef",
@@ -394,17 +394,25 @@
       "proxy_id": "85cb745ba2eb3340a0a2",
       "type": "MTProto",
       "status": "working",
-      "latency_ms": 114,
+      "latency_ms": 119,
       "failure_code": "none",
-      "checked_at": "2026-12-05T05:48:03Z"
+      "checked_at": "2026-12-05T15:07:20Z"
+    },
+    {
+      "proxy_id": "86402c02e98ec8f4583f",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:30Z"
     },
     {
       "proxy_id": "89d4aaf4ae37263df906",
       "type": "MTProto",
       "status": "working",
-      "latency_ms": 90,
+      "latency_ms": 109,
       "failure_code": "none",
-      "checked_at": "2026-12-05T05:48:03Z"
+      "checked_at": "2026-12-05T15:07:20Z"
     },
     {
       "proxy_id": "91d89613ee4dfd9ab000",
@@ -428,15 +436,7 @@
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:15:53Z"
-    },
-    {
-      "proxy_id": "996ae3e17e9fb48f023b",
-      "type": "MTProto",
-      "status": "failed",
-      "latency_ms": null,
-      "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:16:00Z"
+      "checked_at": "2026-12-05T15:07:23Z"
     },
     {
       "proxy_id": "9a718d476de34cb4d629",
@@ -447,6 +447,22 @@
       "checked_at": "2026-12-04T17:05:10Z"
     },
     {
+      "proxy_id": "9d4caf64c07cd0f099a4",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:34Z"
+    },
+    {
+      "proxy_id": "9d8cbd1e4c5cd87b42bb",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:30Z"
+    },
+    {
       "proxy_id": "a0b6ac39b9145e3a3d4a",
       "type": "MTProto",
       "status": "failed",
@@ -455,12 +471,12 @@
       "checked_at": "2026-12-04T17:05:06Z"
     },
     {
-      "proxy_id": "a4a81169e433e06f3834",
+      "proxy_id": "a54da2f07a921b00b9b4",
       "type": "MTProto",
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
-      "checked_at": "2026-12-05T05:48:17Z"
+      "checked_at": "2026-12-05T15:07:27Z"
     },
     {
       "proxy_id": "a67229515b05de932952",
@@ -487,30 +503,6 @@
       "checked_at": "2026-12-04T23:56:24Z"
     },
     {
-      "proxy_id": "b2b7709d6c25ce9c3ca4",
-      "type": "MTProto",
-      "status": "failed",
-      "latency_ms": null,
-      "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:15:53Z"
-    },
-    {
-      "proxy_id": "b2b801742c3c00d24497",
-      "type": "MTProto",
-      "status": "failed",
-      "latency_ms": null,
-      "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:16:03Z"
-    },
-    {
-      "proxy_id": "b49e21dec24ed3e10c54",
-      "type": "MTProto",
-      "status": "failed",
-      "latency_ms": null,
-      "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:15:56Z"
-    },
-    {
       "proxy_id": "b535f4d977451061ec1b",
       "type": "MTProto",
       "status": "failed",
@@ -519,12 +511,36 @@
       "checked_at": "2026-12-04T23:56:24Z"
     },
     {
-      "proxy_id": "bbe6374ec89023789dc0",
+      "proxy_id": "b5f990ef3ee74e4d33b3",
       "type": "MTProto",
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:16:00Z"
+      "checked_at": "2026-12-05T15:07:30Z"
+    },
+    {
+      "proxy_id": "b62b40951aa146eb0da8",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:23Z"
+    },
+    {
+      "proxy_id": "ba2d1012af02eaa7de0d",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:27Z"
+    },
+    {
+      "proxy_id": "c27eb6bd64787eed7161",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:23Z"
     },
     {
       "proxy_id": "c40a2f6d19a9bd00b433",
@@ -535,12 +551,28 @@
       "checked_at": "2026-12-05T05:48:07Z"
     },
     {
+      "proxy_id": "c6ac8d07410ba3c794da",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:34Z"
+    },
+    {
       "proxy_id": "c952cc83faad78b8edc5",
       "type": "MTProto",
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
       "checked_at": "2026-12-05T05:48:17Z"
+    },
+    {
+      "proxy_id": "cca019cb0c8174947b81",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:30Z"
     },
     {
       "proxy_id": "d7a2261416ba917be6a1",
@@ -561,10 +593,10 @@
     {
       "proxy_id": "d90733bc2a11afa1b7cc",
       "type": "MTProto",
-      "status": "working",
-      "latency_ms": 100,
-      "failure_code": "none",
-      "checked_at": "2026-12-05T05:48:03Z"
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:23Z"
     },
     {
       "proxy_id": "d921a2af43ae905fa9da",
@@ -575,12 +607,12 @@
       "checked_at": "2026-12-04T17:05:06Z"
     },
     {
-      "proxy_id": "de8521c5ba604af9ece7",
+      "proxy_id": "da3dda8b80de14f603dd",
       "type": "MTProto",
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
-      "checked_at": "2026-12-04T08:16:03Z"
+      "checked_at": "2026-12-05T15:07:27Z"
     },
     {
       "proxy_id": "df810f48f598c672bd45",
@@ -588,7 +620,7 @@
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
-      "checked_at": "2026-12-04T23:56:31Z"
+      "checked_at": "2026-12-05T15:07:27Z"
     },
     {
       "proxy_id": "e0e76ef3b850aa84ebde",
@@ -604,7 +636,7 @@
       "status": "failed",
       "latency_ms": null,
       "failure_code": "timeout",
-      "checked_at": "2026-12-04T23:56:24Z"
+      "checked_at": "2026-12-05T15:07:27Z"
     },
     {
       "proxy_id": "e42603df55a0d9959127",
@@ -613,14 +645,6 @@
       "latency_ms": null,
       "failure_code": "timeout",
       "checked_at": "2026-12-05T05:48:17Z"
-    },
-    {
-      "proxy_id": "eaa22915ce640691cf9d",
-      "type": "MTProto",
-      "status": "failed",
-      "latency_ms": null,
-      "failure_code": "timeout",
-      "checked_at": "2026-12-04T17:05:06Z"
     },
     {
       "proxy_id": "efa78ae25de3a1b38ce0",
@@ -679,6 +703,14 @@
       "checked_at": "2026-12-05T05:48:14Z"
     },
     {
+      "proxy_id": "f7ce6ffd663313d2ef75",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:30Z"
+    },
+    {
       "proxy_id": "f952ca9806d52ef0a9d7",
       "type": "MTProto",
       "status": "failed",
@@ -701,6 +733,14 @@
       "latency_ms": null,
       "failure_code": "timeout",
       "checked_at": "2026-12-04T23:56:31Z"
+    },
+    {
+      "proxy_id": "fcf4e213814de6f2a964",
+      "type": "MTProto",
+      "status": "failed",
+      "latency_ms": null,
+      "failure_code": "timeout",
+      "checked_at": "2026-12-05T15:07:27Z"
     }
   ]
 }
