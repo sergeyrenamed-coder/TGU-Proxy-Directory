@@ -1,38 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T21:38:31Z",
+  "generated_at": "2026-12-25T01:53:41Z",
   "overall_status": "ok",
   "totals": {
-    "total": 1070,
-    "mtproto": 1020,
-    "socks5": 50,
+    "total": 1147,
+    "mtproto": 1081,
+    "socks5": 66,
     "stale": 0,
-    "unsupported": 1274,
-    "tested": 1518,
-    "working": 1070,
-    "rejected": 448
+    "unsupported": 1324,
+    "tested": 1605,
+    "working": 1147,
+    "rejected": 458
   },
   "probe": {
-    "tested": 1518,
-    "working": 1070,
-    "rejected": 448,
-    "mtproto_working": 1020,
-    "socks5_working": 50,
+    "tested": 1605,
+    "working": 1147,
+    "rejected": 458,
+    "mtproto_working": 1081,
+    "socks5_working": 66,
     "failure_reasons": {
-      "TCP connect:OSError:No reachable public address for proxy host (TimeoutError: timed out).": 197,
-      "MTProto response:ConnectionResetError:[Errno 104] Connection reset by peer": 65,
-      "MTProto response:OSError:Remote endpoint closed the connection.": 49,
-      "MTProto response:OSError:Invalid intermediate response frame length.": 45,
-      "MTProto response:TimeoutError:timed out": 24,
-      "SOCKS5 CONNECT to Telegram DC:TimeoutError:timed out": 16,
-      "SOCKS5 negotiation:OSError:SOCKS5 endpoint rejected no-auth negotiation.": 15,
-      "TCP connect:OSError:No reachable public address for proxy host (ConnectionRefusedError: [Errno 111] Connection refused).": 13,
-      "SOCKS5 negotiation:TimeoutError:timed out": 11,
-      "SOCKS5 negotiation:ConnectionResetError:[Errno 104] Connection reset by peer": 10,
+      "TCP connect:OSError:No reachable public address for proxy host (TimeoutError: timed out).": 224,
+      "MTProto response:OSError:Remote endpoint closed the connection.": 50,
+      "MTProto response:ConnectionResetError:[Errno 104] Connection reset by peer": 42,
+      "MTProto response:OSError:Invalid intermediate response frame length.": 41,
+      "TCP connect:OSError:No reachable public address for proxy host (ConnectionRefusedError: [Errno 111] Connection refused).": 28,
+      "MTProto response:TimeoutError:timed out": 18,
+      "SOCKS5 CONNECT to Telegram DC:TimeoutError:timed out": 18,
+      "SOCKS5 negotiation:TimeoutError:timed out": 17,
+      "SOCKS5 negotiation:OSError:SOCKS5 endpoint rejected no-auth negotiation.": 10,
+      "SOCKS5 negotiation:ConnectionResetError:[Errno 104] Connection reset by peer": 7,
       "SOCKS5 CONNECT to Telegram DC:OSError:SOCKS5 CONNECT to Telegram DC failed.": 2,
-      "SOCKS5 negotiation:OSError:Remote endpoint closed the connection.": 1
+      "SOCKS5 CONNECT to Telegram DC:OSError:Remote endpoint closed the connection.": 1
     },
-    "elapsed_ms": 193857
+    "elapsed_ms": 210406
   },
   "sources": [
     {
@@ -41,21 +41,15 @@
       "kind": "MTProto",
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/stable/proxies.json",
       "status": "ok",
-      "fetched": 615,
-      "usable": 453,
-      "unsupported": 158,
-      "elapsed_ms": 350,
+      "fetched": 636,
+      "usable": 474,
+      "unsupported": 162,
+      "elapsed_ms": 233,
       "error": null,
-      "tested": 457,
-      "working": 453,
-      "failed_probes": 4,
-      "failed_reasons": {
-        "TCP connect:OSError:No reachable public address for proxy host (TimeoutError: timed out).": 1,
-        "MTProto response:OSError:Remote endpoint closed the connection.": 1,
-        "MTProto response:TimeoutError:timed out": 1,
-        "TCP connect:OSError:No reachable public address for proxy host (ConnectionRefusedError: [Errno 111] Connection refused).": 1
-      },
-      "checked_at": "2026-12-24T21:38:31Z"
+      "tested": 474,
+      "working": 474,
+      "failed_probes": 0,
+      "checked_at": "2026-12-25T01:53:41Z"
     },
     {
       "id": "radikal-verified",
@@ -63,22 +57,15 @@
       "kind": "MTProto",
       "url": "https://raw.githubusercontent.com/0xRadikal/Free-Telegram-Proxy/main/verified/proxies.json",
       "status": "ok",
-      "fetched": 1540,
-      "usable": 1006,
-      "unsupported": 498,
-      "elapsed_ms": 231,
+      "fetched": 1628,
+      "usable": 1079,
+      "unsupported": 549,
+      "elapsed_ms": 151,
       "error": null,
-      "tested": 1042,
-      "working": 1006,
-      "failed_probes": 36,
-      "failed_reasons": {
-        "TCP connect:OSError:No reachable public address for proxy host (TimeoutError: timed out).": 1,
-        "MTProto response:OSError:Remote endpoint closed the connection.": 3,
-        "MTProto response:TimeoutError:timed out": 5,
-        "TCP connect:OSError:No reachable public address for proxy host (ConnectionRefusedError: [Errno 111] Connection refused).": 2,
-        "MTProto response:ConnectionResetError:[Errno 104] Connection reset by peer": 25
-      },
-      "checked_at": "2026-12-24T21:38:31Z"
+      "tested": 1079,
+      "working": 1079,
+      "failed_probes": 0,
+      "checked_at": "2026-12-25T01:53:41Z"
     },
     {
       "id": "tgmtproxy",
@@ -87,22 +74,22 @@
       "url": "https://raw.githubusercontent.com/tgmtproxy/mtproxy/main/proxies.json",
       "status": "ok",
       "fetched": 900,
-      "usable": 151,
-      "unsupported": 592,
-      "elapsed_ms": 142,
+      "usable": 161,
+      "unsupported": 584,
+      "elapsed_ms": 113,
       "error": null,
-      "tested": 308,
-      "working": 151,
-      "failed_probes": 157,
+      "tested": 316,
+      "working": 161,
+      "failed_probes": 155,
       "failed_reasons": {
-        "MTProto response:OSError:Remote endpoint closed the connection.": 48,
         "MTProto response:ConnectionResetError:[Errno 104] Connection reset by peer": 42,
-        "MTProto response:TimeoutError:timed out": 19,
-        "MTProto response:OSError:Invalid intermediate response frame length.": 45,
-        "TCP connect:OSError:No reachable public address for proxy host (TimeoutError: timed out).": 2,
+        "MTProto response:TimeoutError:timed out": 18,
+        "MTProto response:OSError:Remote endpoint closed the connection.": 50,
+        "MTProto response:OSError:Invalid intermediate response frame length.": 41,
+        "TCP connect:OSError:No reachable public address for proxy host (TimeoutError: timed out).": 3,
         "TCP connect:OSError:No reachable public address for proxy host (ConnectionRefusedError: [Errno 111] Connection refused).": 1
       },
-      "checked_at": "2026-12-24T21:38:31Z"
+      "checked_at": "2026-12-25T01:53:41Z"
     },
     {
       "id": "freedom-checker",
@@ -110,15 +97,15 @@
       "kind": "MTProto / SOCKS5",
       "url": "https://freedomchecker.ateo.digital/api/snapshot.json",
       "status": "ok",
-      "fetched": 34,
+      "fetched": 37,
       "usable": 8,
-      "unsupported": 26,
-      "elapsed_ms": 927,
+      "unsupported": 29,
+      "elapsed_ms": 661,
       "error": null,
       "tested": 8,
       "working": 8,
       "failed_probes": 0,
-      "checked_at": "2026-12-24T21:38:31Z"
+      "checked_at": "2026-12-25T01:53:41Z"
     },
     {
       "id": "monosans-socks5",
@@ -126,26 +113,26 @@
       "kind": "SOCKS5",
       "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt",
       "status": "ok",
-      "fetched": 309,
-      "usable": 50,
+      "fetched": 369,
+      "usable": 66,
       "unsupported": 0,
-      "elapsed_ms": 49,
+      "elapsed_ms": 23,
       "error": null,
       "limited": 0,
-      "tested": 309,
-      "working": 50,
-      "failed_probes": 259,
+      "tested": 369,
+      "working": 66,
+      "failed_probes": 303,
       "failed_reasons": {
-        "TCP connect:OSError:No reachable public address for proxy host (TimeoutError: timed out).": 194,
-        "SOCKS5 CONNECT to Telegram DC:TimeoutError:timed out": 16,
-        "SOCKS5 negotiation:OSError:SOCKS5 endpoint rejected no-auth negotiation.": 15,
-        "SOCKS5 negotiation:ConnectionResetError:[Errno 104] Connection reset by peer": 10,
-        "SOCKS5 negotiation:TimeoutError:timed out": 11,
-        "TCP connect:OSError:No reachable public address for proxy host (ConnectionRefusedError: [Errno 111] Connection refused).": 10,
+        "TCP connect:OSError:No reachable public address for proxy host (TimeoutError: timed out).": 221,
+        "SOCKS5 CONNECT to Telegram DC:OSError:Remote endpoint closed the connection.": 1,
+        "SOCKS5 CONNECT to Telegram DC:TimeoutError:timed out": 18,
+        "SOCKS5 negotiation:OSError:SOCKS5 endpoint rejected no-auth negotiation.": 10,
+        "SOCKS5 negotiation:ConnectionResetError:[Errno 104] Connection reset by peer": 7,
         "SOCKS5 CONNECT to Telegram DC:OSError:SOCKS5 CONNECT to Telegram DC failed.": 2,
-        "SOCKS5 negotiation:OSError:Remote endpoint closed the connection.": 1
+        "SOCKS5 negotiation:TimeoutError:timed out": 17,
+        "TCP connect:OSError:No reachable public address for proxy host (ConnectionRefusedError: [Errno 111] Connection refused).": 27
       },
-      "checked_at": "2026-12-24T21:38:31Z"
+      "checked_at": "2026-12-25T01:53:41Z"
     }
   ]
 }
